@@ -73,6 +73,12 @@ Supporting modules in `4_shell/srcs`:
 - `builtins`: the built-in utilities.
 - `cmd_sub`: command substitution.
 
+### Design diagram
+
+[![minishell design diagram](docs/diagram/minishell_diagram.png)](docs/diagram/minishell_diagram.png)
+
+*Click the image to open it at full resolution. The editable version is on [Excalidraw](https://excalidraw.com/#room=01ba22c634c41561fdf2,vhhfkBWmOlkE0CxGHVoCBw).*
+
 ## Instructions
 
 ### Requirements
